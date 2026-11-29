@@ -1,9 +1,7 @@
 import { Outlet } from "react-router";
 
-export function EditorSettngsLayout() {
+export function AuthProvider(){
     return(
-        <>
         <Outlet />
-        </>
     );
 }

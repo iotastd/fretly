@@ -1,29 +1,20 @@
-import { EditorMainPage } from "./project/editor/main/page";
-import { EditorSettngsLayout } from "./project/editor/settings/layouts/EditorSettngsLayout";
+export * from "./auth/layouts/AuthLayout";
+export * from "./auth/pages/login/page";
+export * from "./auth/pages/register/page";
 
-import { LandingPage } from "./landing/page";
+export * from "./landing/page";
 
-import { ProjectListPage } from "./project/list/page";
-import { ProjectViewPage } from "./project/view/page";
+export * from "./project/editor/main/page";
+export * from "./project/editor/main/layouts/ProjectEditorLayout";
+export * from "./project/editor/settings/layouts/EditorSettingsLayout";
+// export * from "./project/editor/settings/pages/overview/page";
+// export * from "./project/editor/settings/pages/prefrences/page";
+export * from "./project/list/page";
+export * from "./project/view/page";
 
-import { UserProfileViewPage } from "./user/profile/view/page";
-import { UserProfileEditPage } from "./user/profile/edit/page";
-import { UserSettingsLayout } from "./user/settings/layouts/UserSettingsLayout";
-
-import { AuthLayout } from "./auth/layouts/AuthLayout";
-import { LoginPage } from "./auth/pages/login/pages";
-import { RegisterPage } from "./auth/pages/register/pages";
-
-export {
-    EditorMainPage,
-    EditorSettngsLayout,
-    LandingPage,
-    ProjectListPage,
-    ProjectViewPage,
-    UserProfileEditPage,
-    UserProfileViewPage,
-    UserSettingsLayout,
-    AuthLayout,
-    LoginPage,
-    RegisterPage,
-}
+export * from "./user/profile/edit/page";
+export * from "./user/profile/view/page";
+export * from "./user/settings/layouts/UserSettingsLayout";
+// export * from "./user/settings/pages/overview/page";
+// export * from "./user/settings/pages/prefrences/page";
+// export * from "./user/settings/pages/security/page";

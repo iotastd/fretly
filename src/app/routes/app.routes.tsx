@@ -1,8 +1,20 @@
 import { createBrowserRouter } from "react-router";
-import { AppProvider } from "@providers";
-import { authRoutes, featureRoutes } from "@routes";
+import { AppProvider, AuthProvider } from "@providers";
+import {
+    LandingPage,
+    ProjectEditorMainPage,
+    ProjectListPage,
+    ProjectViewPage,
+    UserProfileViewPage,
+    AuthLayout,
+    EditorSetingsLayout,
+    LoginPage,
+    RegisterPage,
+    UserProfileEditPage,
+    UserSettingsLayout,
+    ProjectEditorLayout
+} from "@features";
 import { AppLayout } from "@layouts";
-import { AuthLayout } from "@features";
 
 export const appRoutes = createBrowserRouter([
     {
@@ -11,18 +23,62 @@ export const appRoutes = createBrowserRouter([
         children: [
             {
                 index: true,
-                element: "LandingPage"
+                element: <LandingPage />
             },
             {
                 path: "/",
-                children: featureRoutes,
-                element: <AppLayout />
+                element: <AppLayout />,
+                children: [
+                    {
+                        path: "/projects",
+                        element: <ProjectListPage />
+                    },
+                    {
+                        path: "/users/:username",
+                        element: <UserProfileViewPage />
+                    }
+                ]
             },
             {
-                path: "/auth",
-                children: authRoutes,
-                element: <AuthLayout />
-            }
+                path: "/projects/:projectId",
+                element: <ProjectViewPage />
+            },
+            {
+                path: "/projects/:projectId/edit",
+                element: <ProjectEditorLayout />,
+                children: [
+                    {
+                        index: true,
+                        element: <ProjectEditorMainPage />
+                    }
+                ]
+            },
+            {
+                element: <AuthProvider />,
+                children: [
+                    {
+                        path: "/login",
+                        element: <LoginPage />
+                    },
+                    {
+                        path: "/register",
+                        element: <RegisterPage />
+                    }
+                ]
+            },
+            {
+                path: "/users/:username",
+                element: <UserProfileViewPage />
+            },
+            {
+                path: "/users/:username/edit",
+                element: <UserProfileEditPage />
+            },
+            {
+                path: "/users/:username/settings",
+                element: <UserSettingsLayout />,
+                children: []
+            },
         ]
     }
 ]);

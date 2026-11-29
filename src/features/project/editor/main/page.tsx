@@ -1,9 +1,9 @@
 import { PageHeader } from "@components";
 
-export function EditorMainPage() {
+export function ProjectEditorMainPage() {
     return(
         <main className="page-editor-main">
-            <PageHeader label="" />
+            <PageHeader label="Editor" />
         </main>
     );
 }
