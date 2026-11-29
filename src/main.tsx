@@ -4,6 +4,8 @@ import { createRoot } from "react-dom/client";
 import { appRoutes } from "@routes";
 import { RouterProvider } from "react-router";
 
+import "@styles";
+
 const divRoot = document.getElementById("root")
 const root = createRoot(divRoot!);
 

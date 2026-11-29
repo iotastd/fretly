@@ -1,0 +1,21 @@
+*{
+    color: var(--color-text-label);
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+
+    box-sizing: border-box;
+
+    padding: 0;
+    margin: 0;
+
+    -webkit-user-drag: none;
+    -webkit-tap-highlight-color: transparent;
+}
+body{
+    background: var(--color-base-background);
+}
+body, #root{
+    display: flex;
+    flex-direction: column;
+    
+    height: 100dvh;
+}

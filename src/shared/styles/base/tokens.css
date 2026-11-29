@@ -1,0 +1,31 @@
+:root{
+    color-scheme: dark;
+
+    --color-base-background: hsl(0, 0%, 4%);
+    --color-base-background-reduced: hsl(0, 0%, 0%, 0.4);
+
+    --color-base-solid: hsl(0, 0%, 12%);
+    --color-base-solid-reduced: hsl(0, 0%, 8%);
+    --color-base-solid-raised: hsl(0, 0%, 16%);
+    
+    --color-text-label: hsl(0, 0%, 100%);
+    --color-text-summary: hsl(0, 0%, 80%);
+    --color-text-icon: hsl(0, 0%, 60%);
+
+    --color-brand-primary: hsl(270, 70%, 30%);
+    --color-brand-primary-raised: hsl(270, 70%, 45%);
+
+    --color-brand-accent: hsl(270, 70%, 30%);
+    --color-brand-accent-reduced: hsl(270, 70%, 15%);
+
+    --color-status-error: hsl(6, 71%, 40%);
+    --color-status-error-reduced: hsl(6, 71%, 20%);
+    --color-status-error-raised: hsl(6, 71%, 60%);
+
+    --size-navigation-height: 4em;
+
+    --size-border-thickness: 1px;
+    --size-border-radius: 6px;
+
+    --time-transition-delay: 100ms;
+}

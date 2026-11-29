@@ -1,0 +1,33 @@
+.button{
+    display: flex;
+    cursor: pointer;
+
+    align-items: center;
+    justify-content: center;
+
+    background: var(--color-base-solid-reduced);
+
+    border: none;
+    border-radius: var(--size-border-radius);
+
+    padding: 0.6em;
+}
+.button-icon{
+    font-size: 1.4em;
+}
+
+.button-primary{
+    background: var(--color-brand-primary);
+}
+.button-primary > .button-icon{
+    color: white;
+}
+
+.button-float{
+    position: fixed;
+    bottom: 1em;
+    right: 1em;
+}
+.button-float > .button-icon{
+    font-size: 1.6em;
+}

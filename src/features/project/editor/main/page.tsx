@@ -1,9 +1,11 @@
-import { PageHeader } from "@components";
+import { AddBlockButton } from "./components/AddBlockButton";
+import { AddBlockModal } from "./components/AddBlockModal";
 
 export function ProjectEditorMainPage() {
     return(
         <main className="page-editor-main">
-            <PageHeader label="Editor" />
+            <AddBlockButton />
+            <AddBlockModal />
         </main>
     );
 }
