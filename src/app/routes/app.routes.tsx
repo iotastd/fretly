@@ -1,15 +1,15 @@
 import { createBrowserRouter } from "react-router";
-import { AppProvider, AuthProvider } from "@providers";
+import { AppProvider } from "@providers";
 import {
     LandingPage,
     ProjectEditorMainPage,
     ProjectListPage,
     ProjectViewPage,
     UserProfileViewPage,
-    AuthLayout,
-    EditorSetingsLayout,
-    LoginPage,
-    RegisterPage,
+    UserAuthLayout,
+    ProjectEditorSetingsLayout,
+    UserAuthLoginPage,
+    UserAuthRegisterPage,
     UserProfileEditPage,
     UserSettingsLayout,
     ProjectEditorLayout
@@ -54,15 +54,20 @@ export const appRoutes = createBrowserRouter([
                 ]
             },
             {
-                element: <AuthProvider />,
+                path: "/projects/:projectId/settings",
+                element: <ProjectEditorSetingsLayout />,
+                children: []
+            },
+            {
+                element: <UserAuthLayout />,
                 children: [
                     {
                         path: "/login",
-                        element: <LoginPage />
+                        element: <UserAuthLoginPage />
                     },
                     {
                         path: "/register",
-                        element: <RegisterPage />
+                        element: <UserAuthRegisterPage />
                     }
                 ]
             },

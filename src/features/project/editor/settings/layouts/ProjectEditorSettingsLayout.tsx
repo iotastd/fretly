@@ -1,6 +1,6 @@
 import { Outlet } from "react-router";
 
-export function EditorSetingsLayout() {
+export function ProjectEditorSetingsLayout() {
     return(
         <>
         <Outlet />
