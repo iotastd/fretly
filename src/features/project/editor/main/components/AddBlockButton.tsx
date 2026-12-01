@@ -1,8 +1,13 @@
+import type React from "react";
 import { MdAdd } from "react-icons/md";
 
-export function AddBlockButton(){
+interface AddBlockButtonProps{
+    onClick: React.MouseEventHandler<HTMLButtonElement>;
+}
+
+export function AddBlockButton({ onClick }: AddBlockButtonProps){
     return(
-        <button type="button" className="button button-primary button-float" title="Add a block">
+        <button id="add-block-button" onClick={onClick} type="button" className="button button-primary button-float" title="Add a block">
             <MdAdd className="button-icon" />
         </button>
     );

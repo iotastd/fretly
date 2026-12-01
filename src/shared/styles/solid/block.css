@@ -1,6 +1,18 @@
+:has(.block-visible) #add-block-button > .button-icon{
+    rotate: -45deg;
+}
+.block-hidden{
+    opacity: 0;
+}
+.block-visible{
+    opacity: 1;
+}
 .block-section{
     z-index: 9;
+    
     position: fixed;
+    bottom: 4em;
+    right: 1em;
 
     display: flex;
     flex-direction: column;
@@ -15,6 +27,8 @@
 
     width: 100%;
     max-width: 200px;
+    
+    transition: var(--time-transition-delay) opacity;
 }
 .block-content, .block-list{
     display: flex;

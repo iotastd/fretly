@@ -30,4 +30,5 @@
 }
 .button-float > .button-icon{
     font-size: 1.6em;
+    transition: var(--time-transition-delay) rotate;
 }

@@ -1,4 +1,4 @@
-import { PageHeader } from "@components";
+import type { VisibilityType } from "@types";
 import { MdAdd } from "react-icons/md";
 
 function BlockField({ label }: { label: string }){
@@ -12,9 +12,9 @@ function BlockField({ label }: { label: string }){
     )
 }
 
-export function AddBlockModal(){
+export function AddBlockModal({ visibility = "hidden" }: { visibility: VisibilityType }){
     return(
-        <section className="block-section">
+        <section className={`block-section block-${visibility}`}>
             <div className="block-content">
                 <ul className="block-list">
                     <BlockField label="Tabs" />
