@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { AddBlockButton } from "./components/AddBlockButton";
 import { AddBlockModal } from "./components/AddBlockModal";
-import type { VisibilityType } from "@types";
 import { MainContent } from "./components/MainContent";
+
+import type { VisibilityType } from "@types";
 
 export function ProjectEditorMainPage(){
     const [visibility, setVisibility] = useState<VisibilityType>("hidden");
